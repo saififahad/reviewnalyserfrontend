@@ -7,7 +7,7 @@ import {
   Filter,
   SentimentFilter,
   SyncButton,
-} from "../components/ReviewToolbar";
+} from "../../components/ReviewToolbar";
 import { topBarConfig } from "../config/topBar.config";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -33,12 +33,9 @@ export default function Topbar() {
 
           {/* Desktop / Tablet Toolbar */}
           <div className="hidden flex-1 flex-wrap items-center justify-end gap-3 md:flex">
-            {config.businessSelector && <BusinessSelector />}
-            {config.searchBox && <SearchReviews />}
-            {config.dateRange && <DateRange />}
-            {config.filter && <Filter />}
-            {config.sentimentFilter && <SentimentFilter />}
-            {config.syncButton && <SyncButton />}
+            <BusinessSelector />
+            <DateRange />
+            <SyncButton />
           </div>
 
           {/* Mobile Hamburger */}
@@ -56,12 +53,9 @@ export default function Topbar() {
         {/* Mobile Toolbar Dropdown */}
         {isMenuOpen && (
           <div className="mt-4 flex flex-col gap-3 border-t border-gray-200 pt-4 md:hidden">
-            {config.businessSelector && <BusinessSelector />}
-            {config.searchBox && <SearchReviews />}
-            {config.dateRange && <DateRange />}
-            {config.filter && <Filter />}
-            {config.sentimentFilter && <SentimentFilter />}
-            {config.syncButton && <SyncButton />}
+            <BusinessSelector />
+            <DateRange />
+            <SyncButton />
           </div>
         )}
       </div>

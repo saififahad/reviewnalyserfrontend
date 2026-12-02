@@ -19,7 +19,9 @@ export default function RecentReviewsTable() {
           </div>
 
           <div>
-            <h2 className="text-lg font-bold text-gray-900">Recent Reviews</h2>
+            <h2 className="text-lg font-semibold text-gray-900">
+              Recent Reviews
+            </h2>
             <p className="text-sm text-gray-500">
               Latest customer reviews from your connected businesses.
             </p>

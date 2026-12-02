@@ -22,12 +22,10 @@ export default function ReviewTrendChart() {
         </div>
 
         <div>
-          <h2 className="text-lg font-semibold text-gray-900">
-            Sentiment Distribution
-          </h2>
+          <h2 className="text-lg font-semibold text-gray-900">Reviews Trend</h2>
 
           <p className="text-sm text-gray-500 mt-1">
-            Overall sentiment of analyzed reviews.
+            Track how your review sentiment changes over time.
           </p>
         </div>
       </div>
