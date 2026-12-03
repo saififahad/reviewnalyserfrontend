@@ -1,18 +1,24 @@
 "use client";
 
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from "recharts";
-
 import { PieChart as PieChartIcon } from "lucide-react";
-
 import { sentimentDistributionData } from "@/app/mock_data";
 
+type CustomizedLabelProps = {
+  cx?: number;
+  cy?: number;
+  midAngle?: number;
+  outerRadius?: number;
+  percent?: number;
+};
+
 const renderCustomizedLabel = ({
-  cx,
-  cy,
-  midAngle,
-  outerRadius,
-  percent,
-}: any) => {
+  cx = 0,
+  cy = 0,
+  midAngle = 0,
+  outerRadius = 0,
+  percent = 0,
+}: CustomizedLabelProps) => {
   const RADIAN = Math.PI / 180;
 
   // Position label inside each slice

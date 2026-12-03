@@ -1,13 +1,6 @@
 "use client";
 
-import {
-  BusinessSelector,
-  SearchReviews,
-  DateRange,
-  Filter,
-  SentimentFilter,
-  SyncButton,
-} from "../../components/ReviewToolbar";
+import { TopbarFilters, SyncButton } from "./TopbarFilters";
 import { topBarConfig } from "../config/topBar.config";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -33,8 +26,7 @@ export default function Topbar() {
 
           {/* Desktop / Tablet Toolbar */}
           <div className="hidden flex-1 flex-wrap items-center justify-end gap-3 md:flex">
-            <BusinessSelector />
-            <DateRange />
+            <TopbarFilters />
             <SyncButton />
           </div>
 
@@ -53,8 +45,7 @@ export default function Topbar() {
         {/* Mobile Toolbar Dropdown */}
         {isMenuOpen && (
           <div className="mt-4 flex flex-col gap-3 border-t border-gray-200 pt-4 md:hidden">
-            <BusinessSelector />
-            <DateRange />
+            <TopbarFilters />
             <SyncButton />
           </div>
         )}

@@ -11,8 +11,6 @@ import {
   Settings,
   ChevronsLeft,
   ChevronsRight,
-  ChevronRight,
-  LogOut,
   type LucideIcon,
 } from "lucide-react";
 

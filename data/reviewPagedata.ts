@@ -1,15 +1,6 @@
 // Filters Data
-import {
-  Filter,
-  Star,
-  Smile,
-  Tag,
-  MessageCircle,
-  Check,
-  X,
-} from "lucide-react";
+import { Star, Smile, MessageCircle } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
-import { FaYelp } from "react-icons/fa";
 
 type FiltersDataType = {
   label: string;

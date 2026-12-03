@@ -397,7 +397,7 @@ export default function ReviewsTable() {
               </div>
             </TableCell>
             <TableCell>
-              <p className="max-w-[220px] truncate text-sm">
+              <p className="max-w-55 truncate text-sm">
                 Good food and service, but the seating area can get noisy...
               </p>
             </TableCell>
