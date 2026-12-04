@@ -65,7 +65,7 @@ export default function SentimentDistributionChart() {
       {/* Chart + Legend */}
       <div className="grid grid-cols-1 sm:grid-cols-[1.4fr_0.8fr] items-center gap-4">
         {/* Pie Chart */}
-        <div className="w-full h-[260px]">
+        <div className="w-full h-65">
           <ResponsiveContainer width="100%" height="100%">
             <PieChart>
               <Pie

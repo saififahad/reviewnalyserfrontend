@@ -1,5 +1,11 @@
-import React from "react";
+import KpiCards from "@/components/Analytics/KpiCards";
+import SentimentPeriod from "@/components/Analytics/SentimentOverTime";
 
 export default function page() {
-  return <div>Analytics</div>;
+  return (
+    <div className="space-y-5">
+      <KpiCards />
+      <SentimentPeriod />
+    </div>
+  );
 }
