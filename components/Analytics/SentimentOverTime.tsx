@@ -1,5 +1,5 @@
 import { TrendingUp } from "lucide-react";
-import SentimentOverTime from "../charts/SentimentOverTime";
+import SentimentOverTime from "../charts/SentimentOverTimeChart";
 import { Card, CardContent } from "../ui/card";
 export default function SentimentPeriod() {
   return (

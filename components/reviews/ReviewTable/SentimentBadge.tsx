@@ -1,5 +1,5 @@
 import React from "react";
 
-export default function RatingsDistribution() {
+export default function SentimentBadge() {
   return <div></div>;
 }

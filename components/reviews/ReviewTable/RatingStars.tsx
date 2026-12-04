@@ -1,5 +1,5 @@
 import React from "react";
 
-export default function KeywordTrendsTable() {
+export default function RatingStars() {
   return <div></div>;
 }

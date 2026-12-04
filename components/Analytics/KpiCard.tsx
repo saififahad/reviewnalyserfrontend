@@ -32,7 +32,7 @@ export default function KpiCard({
             <div>
               <p className="text-[15px] text-gray-500 mb-2">{label}</p>
               <div className="mt-0.5 flex items-center gap-2">
-                <h3 className="text-3xl font-bold leading-none text-gray-900">
+                <h3 className="text-2xl font-bold leading-none text-gray-900">
                   {value}
                   <span className="text-xs"></span>
                 </h3>

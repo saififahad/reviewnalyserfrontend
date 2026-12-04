@@ -1,5 +1,5 @@
 import React from "react";
 
-export default function AvgReplyTime() {
+export default function StatusBadge() {
   return <div></div>;
 }

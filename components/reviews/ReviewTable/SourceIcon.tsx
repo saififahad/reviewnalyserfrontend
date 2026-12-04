@@ -1,5 +1,5 @@
 import React from "react";
 
-export default function RepliesSent() {
+export default function SourceIcon() {
   return <div></div>;
 }

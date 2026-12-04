@@ -15,7 +15,6 @@ import { TrendingUp } from "lucide-react";
 export default function ReviewTrendChart() {
   return (
     <div className="bg-white rounded-2xl border border-gray-100 p-5 shadow-sm">
-      {/* Header */}
       <div className="flex items-start gap-3 mb-5">
         <div className="p-2 rounded-lg bg-indigo-50">
           <TrendingUp size={22} className="text-indigo-600" />
