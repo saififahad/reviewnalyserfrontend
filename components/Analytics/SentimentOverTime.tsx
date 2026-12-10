@@ -4,9 +4,9 @@ import { Card, CardContent } from "../ui/card";
 export default function SentimentPeriod() {
   return (
     <div>
-      <Card className="mb-3 rounded-xl border-[#e9e6f4] shadow-sm">
+      <Card className="rounded-xl border-[#e9e6f4] shadow-sm">
         <CardContent className="p-3.5">
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="flex items-center gap-2 text-sm font-extrabold">
               <TrendingUp size={21} className="text-violet-600" />
               Sentiment Over Time

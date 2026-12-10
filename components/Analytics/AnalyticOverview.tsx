@@ -7,16 +7,17 @@ import {
   Tag,
   TrendingUp,
 } from "lucide-react";
-import AnalyticsCard from "./AnalyticsCard";
+import AnalyticsCard from "./AnalyticCard";
 import SentimentOverTime from "../charts/SentimentOverTimeChart";
 import ChartLegends from "./ChartLegends";
 import RatingsDistributionChart from "../charts/RatingsDistributionChart";
 import ReviewsPerWeekChart from "../charts/ReviewsPerWeekChart";
+import KeywordTrendTable from "./KeywordTrendTable";
+import ResponseMatrics from "./ResponseMatrics";
 
-export default function AnalyticsCards() {
+export default function AnalyticOverview() {
   return (
-    <div>
-      {/* Sentiment Distribution Chart */}
+    <div className="space-y-5">
       <div>
         <AnalyticsCard
           title={"Sentiments Over Time"}
@@ -34,8 +35,7 @@ export default function AnalyticsCards() {
           <SentimentOverTime />
         </AnalyticsCard>
       </div>
-      {/* Google vs yelp Rating Distribution */}
-      <div className="grid grid-cols-2 gap-2">
+      <div className="grid grid-cols-2 gap-4">
         <AnalyticsCard
           title={"Google vs Yelp Rating Distribution"}
           icon={PieChart}
@@ -66,12 +66,12 @@ export default function AnalyticsCards() {
           <ReviewsPerWeekChart />
         </AnalyticsCard>
       </div>
-      <div className="grid grid-cols-2 gap-2">
+      <div className="grid grid-cols-2 gap-4">
         <AnalyticsCard title={"Keyword Trends"} icon={Tag}>
-          Bar Chart
+          <KeywordTrendTable />
         </AnalyticsCard>
         <AnalyticsCard title={"Response Metrics"} icon={MessageCircle}>
-          Bar Chart
+          <ResponseMatrics />
         </AnalyticsCard>
       </div>
     </div>

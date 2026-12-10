@@ -1,5 +1,9 @@
-import React from "react";
+import OverallAISummary from "@/components/Insights/OverallAISummary";
 
 export default function page() {
-  return <div>Insights</div>;
+  return (
+    <div className="space-y-5">
+      <OverallAISummary />
+    </div>
+  );
 }
