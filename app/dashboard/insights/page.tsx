@@ -1,9 +1,9 @@
-import OverallAISummary from "@/components/Insights/OverallAISummary";
+import InsightContent from "@/components/Insights/InsightContent";
 
 export default function page() {
   return (
-    <div className="space-y-5">
-      <OverallAISummary />
+    <div>
+      <InsightContent />
     </div>
   );
 }
