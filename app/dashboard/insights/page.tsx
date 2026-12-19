@@ -1,9 +1,9 @@
-import InsightContent from "@/components/Insights/InsightContent";
+import InsightPage from "@/components/Insights/InsightPage";
 
 export default function page() {
   return (
     <div>
-      <InsightContent />
+      <InsightPage />
     </div>
   );
 }

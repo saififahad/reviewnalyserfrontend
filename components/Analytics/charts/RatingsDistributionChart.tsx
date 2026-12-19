@@ -1,3 +1,6 @@
+"use client";
+
+import { ratingData } from "@/data/analytics-page";
 import {
   Bar,
   BarChart,
@@ -7,14 +10,6 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-
-const ratingData = [
-  { rating: "1 ⭐", google: 36, yelp: 22 },
-  { rating: "2 ⭐", google: 48, yelp: 35 },
-  { rating: "3 ⭐", google: 102, yelp: 59 },
-  { rating: "4 ⭐", google: 238, yelp: 112 },
-  { rating: "5 ⭐", google: 319, yelp: 177 },
-];
 
 export default function RatingsDistributionChart() {
   return (

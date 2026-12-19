@@ -1,5 +1,5 @@
-import Sidebar from "../layout/Sidebar";
-import Topbar from "../layout/Topbar";
+import Sidebar from "@/components/layout/Sidebar";
+import Topbar from "@/components/layout/Topbar";
 
 export default function layout({ children }: { children: React.ReactNode }) {
   return (

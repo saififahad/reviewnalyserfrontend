@@ -1,5 +1,6 @@
 "use client";
 
+import { sentimentData } from "@/data/analytics-page";
 import {
   Line,
   XAxis,
@@ -10,23 +11,7 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
-const sentimentData = [
-  { date: "Aug 4", positive: 52, neutral: 20, negative: 9 },
-  { date: "Aug 11", positive: 59, neutral: 20, negative: 9 },
-  { date: "Aug 18", positive: 55, neutral: 19, negative: 11 },
-  { date: "Aug 25", positive: 60, neutral: 18, negative: 9 },
-  { date: "Sep 1", positive: 66, neutral: 21, negative: 8 },
-  { date: "Sep 8", positive: 63, neutral: 20, negative: 11 },
-  { date: "Sep 15", positive: 72, neutral: 18, negative: 10 },
-  { date: "Sep 22", positive: 68, neutral: 19, negative: 10 },
-  { date: "Sep 29", positive: 70, neutral: 21, negative: 9 },
-  { date: "Oct 6", positive: 73, neutral: 20, negative: 11 },
-  { date: "Oct 13", positive: 73, neutral: 19, negative: 10 },
-  { date: "Oct 20", positive: 78, neutral: 20, negative: 9 },
-  { date: "Oct 27", positive: 82, neutral: 20, negative: 10 },
-];
-
-export default function SentimentOverTime() {
+export default function SentimentOverTimeChart() {
   return (
     <div className="h-45 w-full">
       <ResponsiveContainer width="100%" height="100%">

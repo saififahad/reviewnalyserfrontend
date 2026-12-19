@@ -1,10 +1,10 @@
+import { Card, CardContent } from "@/components/ui/card";
 import type { InsightCardProps } from "@/types/ai-insights";
 import {
   CheckCircle2,
   TargetIcon,
   TriangleExclamationPoint,
 } from "lucide-react";
-import { Card, CardContent } from "../ui/card";
 
 export default function InsightCard({
   label,

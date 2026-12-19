@@ -94,7 +94,7 @@ export default function Sidebar() {
                 title={label}
                 className={`flex items-center gap-3 overflow-hidden rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-blue-50 text-blue-600"
+                    ? "bg-blue-50 text-violet-600"
                     : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
                 }`}
               >

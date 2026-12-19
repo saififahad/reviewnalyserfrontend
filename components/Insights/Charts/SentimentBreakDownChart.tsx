@@ -1,3 +1,5 @@
+"use-client";
+
 import { sentimentData, totalReviews } from "@/data/insights-page";
 import { Cell, Pie, PieChart, ResponsiveContainer } from "recharts";
 

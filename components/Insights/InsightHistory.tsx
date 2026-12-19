@@ -1,5 +1,5 @@
 import { RotateCcwClock } from "lucide-react";
-import InsightChartCard from "./InsightChartCard";
+import InsightChartCard from "./cards/InsightChartCard";
 import InsightHistoryTable from "./InsightHistoryTable";
 
 export default function InsightHistory() {

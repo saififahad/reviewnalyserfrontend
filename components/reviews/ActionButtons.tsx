@@ -7,7 +7,6 @@ export default function ActionButtons() {
         <Sparkles size={17} />
         Analyze Selected (3)
       </button>
-
       <button className="text-sm font-semibold text-violet-700 hover:text-violet-900">
         Clear filters
       </button>

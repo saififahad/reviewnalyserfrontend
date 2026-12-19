@@ -1,3 +1,5 @@
+"use client";
+
 import {
   Bar,
   BarChart,
@@ -15,7 +17,7 @@ export default function KeywordFrequencyChart() {
         <BarChart
           data={keywordFrequencyData}
           layout="vertical"
-          margin={{ top: 4, right: 25, left: 0, bottom: 0 }}
+          margin={{ top: 0, right: 25, left: 0, bottom: 0 }}
           barSize={16}
         >
           <CartesianGrid horizontal={false} vertical={false} />

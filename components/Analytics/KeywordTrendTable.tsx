@@ -10,7 +10,7 @@ import { TrendingDown, TrendingUp } from "lucide-react";
 
 export default function KeywordTrendTable() {
   return (
-    <div className="overflow-x-auto mt-4">
+    <div className="overflow-x-auto">
       <Table>
         <TableHeader>
           <TableRow className="bg-slate-100 hover:bg-slate-100">

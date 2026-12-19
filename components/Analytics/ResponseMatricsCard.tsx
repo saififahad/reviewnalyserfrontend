@@ -1,8 +1,8 @@
 import { Clock3, Layers, Send, TrendingDown } from "lucide-react";
 
-export default function ResponseMatrics() {
+export default function ResponseMatricsCard() {
   return (
-    <div className="mt-4 h-full">
+    <div className="h-full">
       <div className="grid grid-cols-2 h-full">
         {/* Average Reply Time */}
         <div className="border-r h-full">

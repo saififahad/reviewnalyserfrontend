@@ -1,9 +1,9 @@
 "use client";
 import { ChartNoAxesColumnIncreasing, PieChart } from "lucide-react";
 
-import KeywordFrequencyChart from "./Charts/KeywordFrequencyChart";
-import InsightChartCard from "./InsightChartCard";
-import SentimentBreakDownChart from "./Charts/SentimentBreakDownChart";
+import KeywordFrequencyChart from "./charts/KeywordFrequencyChart";
+import InsightChartCard from "./cards/InsightChartCard";
+import SentimentBreakDownChart from "./charts/SentimentBreakDownChart";
 
 export default function InsightChartSection() {
   return (
