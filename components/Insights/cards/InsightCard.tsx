@@ -36,46 +36,44 @@ export default function InsightCard({
   const ItemIcon = cardStyling.itemIcon;
   return (
     <div>
-      <Card className="rounded-xl border border-slate-200 p-0 shadow-sm">
-        <CardContent className="px-2 py-3">
-          <div
-            className={`flex items-center gap-3 rounded-lg ${cardStyling.headerBg} px-3 py-2`}
-          >
-            <Icon className={`h-6 w-6 ${cardStyling.iconColor}`} />
-            <h3 className="text-base font-bold text-slate-900">{label}</h3>
-          </div>
-          <div className="mt-2">
-            {items.map((item) => {
-              return (
-                <div
-                  className="flex items-center gap-3 border-b border-slate-100 px-2 py-2"
-                  key={item.title}
-                >
-                  <ItemIcon
-                    className={`h-5 w-5 shrink-0  ${cardStyling.iconColor}`}
-                  />
-                  <div>
-                    <p className="text-sm font-semibold text-slate-800">
-                      {item.title}
-                    </p>
-                    <p className="text-xs text-slate-500">{item.description}</p>
-                  </div>
-                  {item.priority && (
-                    <span
-                      className={`shrink-0 rounded-md px-2 py-1 text-[10px] font-semibold ${
-                        item.priority === "High"
-                          ? "bg-red-100 text-red-600"
-                          : "bg-amber-100 text-amber-700"
-                      }`}
-                    >
-                      {item.priority}
-                    </span>
-                  )}
+      <Card className="rounded-xl p-4 shadow-sm">
+        <div
+          className={`flex items-center gap-3 rounded-lg ${cardStyling.headerBg} p-2`}
+        >
+          <Icon className={`h-6 w-6 ${cardStyling.iconColor}`} />
+          <h3 className="text-base font-bold text-slate-900">{label}</h3>
+        </div>
+        <div>
+          {items.map((item) => {
+            return (
+              <div
+                className="flex items-center gap-3 border-b border-slate-100 px-2 py-2"
+                key={item.title}
+              >
+                <ItemIcon
+                  className={`h-5 w-5 shrink-0  ${cardStyling.iconColor}`}
+                />
+                <div>
+                  <p className="text-sm font-semibold text-slate-800">
+                    {item.title}
+                  </p>
+                  <p className="text-xs text-slate-500">{item.description}</p>
                 </div>
-              );
-            })}
-          </div>
-        </CardContent>
+                {item.priority && (
+                  <span
+                    className={`shrink-0 rounded-md px-2 py-1 text-[10px] font-semibold ${
+                      item.priority === "High"
+                        ? "bg-red-100 text-red-600"
+                        : "bg-amber-100 text-amber-700"
+                    }`}
+                  >
+                    {item.priority}
+                  </span>
+                )}
+              </div>
+            );
+          })}
+        </div>
       </Card>
     </div>
   );

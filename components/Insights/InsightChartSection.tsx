@@ -12,7 +12,7 @@ export default function InsightChartSection() {
         label="Keyword Frequency"
         icon={ChartNoAxesColumnIncreasing}
         value="Top mentioned keywords in reviews"
-        iconColor="text-indigo-600"
+        iconColor="text-violet-600"
       >
         <KeywordFrequencyChart />
       </InsightChartCard>
@@ -20,7 +20,7 @@ export default function InsightChartSection() {
         label="Sentiment Breakdown"
         icon={PieChart}
         value="Overall Customer Sentiments"
-        iconColor="text-indigo-600"
+        iconColor="text-violet-600"
       >
         <SentimentBreakDownChart />
       </InsightChartCard>

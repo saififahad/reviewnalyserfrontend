@@ -71,7 +71,7 @@ export function SyncButton() {
     <div>
       <button
         type="button"
-        className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 text-sm font-medium text-white transition hover:bg-blue-700 disabled:opacity-70"
+        className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-lg bg-violet-600 px-4 text-sm font-medium text-white transition hover:bg-violet-700 disabled:opacity-70"
       >
         <RefreshCw size={16} />
       </button>

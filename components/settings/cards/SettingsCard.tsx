@@ -1,5 +1,5 @@
 import { SettingsCardProps } from "@/types/settings";
-import { Card } from "../ui/card";
+import { Card } from "../../ui/card";
 
 export default function SettingsCard({
   label,
@@ -11,7 +11,9 @@ export default function SettingsCard({
 }: SettingsCardProps) {
   return (
     <div className={fullHeight ? "h-full" : ""}>
-      <Card className={`rounded-xl p-4 ${fullHeight ? "h-full" : ""}`}>
+      <Card
+        className={`rounded-xl shoadow-sm p-4 ${fullHeight ? "h-full" : ""}`}
+      >
         <div
           className={`flex ${
             layout === "horizontal"
@@ -20,10 +22,12 @@ export default function SettingsCard({
           }`}
         >
           <div className="flex items-center gap-3">
-            <Icon className="h-5 w-5 text-violet-600" />
+            <div className={`p-2 rounded-lg bg-violet-50`}>
+              <Icon size={22} className="h-6 w-6 text-violet-600" />
+            </div>
             <div>
-              <h3 className="font-semibold">{label}</h3>
-              <p className="text-xs text-gray-600">{value}</p>
+              <h3 className="text-base font-bold">{label}</h3>
+              <p className="text-sm text-gray-600">{value}</p>
             </div>
           </div>
           <div className={layout === "horizontal" ? "w-1/2" : "w-full"}>

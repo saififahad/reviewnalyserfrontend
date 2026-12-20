@@ -1,6 +1,6 @@
 import { Bell, ChartNoAxesColumnIncreasing, Layers } from "lucide-react";
 import SentimentThreshold from "./SentimentThreshold";
-import SettingsCard from "./SettingsCard";
+import SettingsCard from "./cards/SettingsCard";
 import AutoAnalyzeReviews from "./AutoAnalyzeReviews";
 import Notifications from "./Notifications";
 

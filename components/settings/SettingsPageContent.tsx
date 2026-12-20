@@ -1,6 +1,6 @@
 import { Globe, MessageSquare, Sparkles } from "lucide-react";
 import { Card } from "../ui/card";
-import SettingsCard from "./SettingsCard";
+import SettingsCard from "./cards/SettingsCard";
 import ReplytoneCard from "./ReplytoneCard";
 import ReplyLanguage from "./ReplyLanguage";
 import ReviewPrefrence from "./ReviewPrefrence";
